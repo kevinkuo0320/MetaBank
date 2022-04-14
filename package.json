@@ -82,9 +82,9 @@
     "extends": "react-app"
   },
   "scripts": {
-    "dev": "react-scripts start",
-    "start": "serve -s build",
-    "build": "react-scripts build",
+    "dev": "node init && react-scripts start",
+    "start": "node init && serve -s build",
+    "build": "node init && react-scripts build",
     "test": "react-scripts test --env=jsdom",
     "eject": "react-scripts eject",
     "heroku-postbuild": "npm run build"
